@@ -1,7 +1,7 @@
 {
   "plan_id": "threads-week-2026-11-25",
-  "version": 8,
-  "status": "PUBLICATION_IN_PROGRESS",
+  "version": 9,
+  "status": "PUBLICATION_BLOCKED_BY_ACCOUNT_LIMIT",
   "timezone": "Asia/Vladivostok",
   "account": "nickkem_vl",
   "brand_id": "8224996",
@@ -554,28 +554,30 @@
           "title": "Гость отменяет участие за день до свадьбы",
           "angle": "Какие причины отмены участия пара спокойно примет?",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-28T12:02:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 17,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440186444",
             "post_uuid": "-7651106630483293012",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-7651106630483293012",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-11-28T12:02:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgRIutgCDmc",
+            "network_post_id": "18046569227836561"
           }
         },
         {
@@ -584,28 +586,30 @@
           "title": "Указывать ли время окончания праздника?",
           "angle": "Планирование такси, присмотра за детьми и дороги домой",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-28T15:08:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 18,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440186543",
             "post_uuid": "5498641061191435438",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=5498641061191435438",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-11-28T15:08:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgRd9_kiP0n",
+            "network_post_id": "18155795743555610"
           }
         },
         {
@@ -614,28 +618,30 @@
           "title": "Фраза из переписки в приглашении",
           "angle": "Фраза начала отношений или первое неловкое сообщение",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-28T18:03:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 19,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440186607",
             "post_uuid": "560575288416684950",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=560575288416684950",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-11-28T18:03:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgRyBgfDSGf",
+            "network_post_id": "18122430224595520"
           }
         },
         {
@@ -644,33 +650,36 @@
           "title": "Что можно поменять после первого варианта?",
           "angle": "Обсуждение текста, фотографий и оформления без выдуманных клиентских историй",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-28T20:58:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 20,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 2,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440186677",
             "post_uuid": "-4966346365608508547",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-4966346365608508547",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-28T20:58:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-29 01:01:07 UTC"
           }
         }
       ],
       "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
-      "status": "PARTIALLY_PUBLISHED"
+      "status": "PARTIALLY_PUBLISHED_WITH_ERRORS"
     },
     {
       "date": "2026-11-29",
@@ -681,28 +690,31 @@
           "title": "Какую часть подготовки жених взял на себя?",
           "angle": "Конкретные ответы женихов 2027 без шуток об их бесполезности",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-29T09:03:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 21,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187191",
             "post_uuid": "165627439672413752",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=165627439672413752",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T09:03:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-29 01:01:07 UTC"
           }
         },
         {
@@ -827,7 +839,7 @@
         }
       ],
       "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
-      "status": "SCHEDULED"
+      "status": "PUBLICATION_BLOCKED"
     },
     {
       "date": "2026-11-30",
@@ -1174,15 +1186,20 @@
   "content_scheduled_through": "2026-12-01",
   "last_scheduled_at": "2026-12-01T20:58:00+10:00",
   "last_live_check": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-11-28 00:58:05 UTC",
-    "published_confirmed_today": 1,
+    "observed_at_utc": "2026-11-29 01:01:07 UTC",
+    "published_confirmed_today": 0,
     "pending_confirmed_today": 4,
-    "published_confirmed_in_checked_range": 6,
+    "error_confirmed_today": 1,
+    "published_confirmed_in_checked_range": 4,
+    "error_confirmed_in_checked_range": 2,
     "checked_dates": [
-      "2026-11-27",
-      "2026-11-28"
-    ]
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "blocking_service_error": "You have reached your Metricool account limit.",
+    "metricool_queue_unchanged": true,
+    "failed_posts_not_rescheduled": true
   }
 }
