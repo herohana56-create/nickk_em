@@ -1,0 +1,14 @@
+[Unit]
+Description=Publish explicitly activated, approved Threads text posts
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=%h/.config/nickkem-threads/live-enabled
+
+[Service]
+Type=oneshot
+UMask=0077
+Environment=THREADS_PUBLISH_ENABLED=1
+ExecStart=/usr/bin/python3 %h/nickk_em/automations/threads_direct/publisher.py run-once --live
+TimeoutStartSec=180
+NoNewPrivileges=true
+PrivateTmp=true

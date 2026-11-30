@@ -1,0 +1,37 @@
+{
+  "task": "threads-direct-publisher",
+  "date": "2026-11-30",
+  "account": "nickkem_vl",
+  "timezone": "Asia/Vladivostok",
+  "status": "OFFLINE_IMPLEMENTATION_PENDING_ACCOUNT_AND_HOST",
+  "user_authorized": "Ну давай попробуем реализовать, да.",
+  "user_answers": {
+    "server": "Сервера нет — сначала соберём и проверим",
+    "meta_app": "Нет — нужна инструкция по подключению"
+  },
+  "implementation": "automations/threads_direct/publisher.py",
+  "guide": "automations/threads_direct/README.md",
+  "live_publishing_enabled": false,
+  "meta_connected": false,
+  "server_deployed": false,
+  "metricool_queue_modified": false,
+  "activated_posts": 0,
+  "offline_verification": {
+    "unit_tests_passed": 25,
+    "existing_review_records_imported": 35,
+    "dry_run_writes": 0,
+    "python_compile_passed": true,
+    "systemd_calendar_syntax_checked": true,
+    "live_systemd_execution_tested": false,
+    "live_meta_requests_tested": false
+  },
+  "first_version_scope": "Text-only approved posts; reject media explicitly",
+  "next_steps": [
+    "Owner creates Threads-use-case Meta app and accepts nickkem_vl tester invitation",
+    "Owner enters temporary token and Threads app secret only in trusted connect terminal",
+    "Run read-only check against the real account",
+    "Select a persistent host, verify access and configure error notifications",
+    "Reconcile Metricool queue and obtain migration/timing decision before activating any post",
+    "Verify real publication only after exact post, profile, media and time are approved"
+  ]
+}
