@@ -1,6 +1,6 @@
 {
   "plan_id": "threads-week-2026-11-25",
-  "version": 9,
+  "version": 10,
   "status": "PUBLICATION_BLOCKED_BY_ACCOUNT_LIMIT",
   "timezone": "Asia/Vladivostok",
   "account": "nickkem_vl",
@@ -714,7 +714,7 @@
             "verified_in_queue": true,
             "provider_detailed_status": "You have reached your Metricool account limit.",
             "post_url": null,
-            "last_status_checked_at_utc": "2026-11-29 01:01:07 UTC"
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -723,28 +723,31 @@
           "title": "Что делать с гостями, которые пока не знают?",
           "angle": "Как обозначить срок ответа, сохранив нормальный тон?",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-29T12:09:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 22,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187260",
             "post_uuid": "-6319635788285653815",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-6319635788285653815",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T12:09:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -753,28 +756,31 @@
           "title": "Три вещи на первом экране приглашения",
           "angle": "Предложить выбрать три вещи, которые гости хотят видеть сразу",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-29T15:05:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 23,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187356",
             "post_uuid": "-6102672060344153059",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-6102672060344153059",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T15:05:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -783,28 +789,31 @@
           "title": "Питомец на свадьбе",
           "angle": "Забавная, но конкретная организационная задача; предложить аудитории поделиться опытом",
           "hook": "Взять собаку на свадьбу — милая идея или потом весь день выяснять, кто сейчас с собакой? 🙂",
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-29T18:02:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 24,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187412",
             "post_uuid": "-527663590826622941",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-527663590826622941",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T18:02:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -813,28 +822,31 @@
           "title": "Приглашение как экскурсия по истории пары",
           "angle": "Любимая песня, место первого свидания и детали для друзей",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-29T20:57:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 25,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187503",
             "post_uuid": "8564739963938424420",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=8564739963938424420",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T20:57:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         }
       ],
@@ -850,28 +862,31 @@
           "title": "Регистрация и праздник в разные дни",
           "angle": "Меньше суеты или подготовка сразу к двум событиям?",
           "hook": null,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-11-30T09:08:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
+          "scheduled": false,
           "published": false,
           "review_display_number": 26,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187904",
             "post_uuid": "-3563018276576474771",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-3563018276576474771",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T09:08:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "post_url": null,
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -996,7 +1011,7 @@
         }
       ],
       "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
-      "status": "SCHEDULED"
+      "status": "PUBLICATION_BLOCKED"
     },
     {
       "date": "2026-12-01",
@@ -1186,17 +1201,17 @@
   "content_scheduled_through": "2026-12-01",
   "last_scheduled_at": "2026-12-01T20:58:00+10:00",
   "last_live_check": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-11-29 01:01:07 UTC",
+    "observed_at_utc": "2026-11-30 01:01:08 UTC",
     "published_confirmed_today": 0,
     "pending_confirmed_today": 4,
     "error_confirmed_today": 1,
-    "published_confirmed_in_checked_range": 4,
-    "error_confirmed_in_checked_range": 2,
+    "published_confirmed_in_checked_range": 0,
+    "error_confirmed_in_checked_range": 6,
     "checked_dates": [
-      "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ],
     "blocking_service_error": "You have reached your Metricool account limit.",
     "metricool_queue_unchanged": true,
