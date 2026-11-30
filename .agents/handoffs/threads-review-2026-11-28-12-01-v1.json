@@ -1,6 +1,6 @@
 {
   "package_id": "threads-review-2026-11-28-12-01-v1",
-  "version": 7,
+  "version": 8,
   "status": "PUBLICATION_BLOCKED_BY_ACCOUNT_LIMIT",
   "account": "nickkem_vl",
   "brand_id": "8224996",
@@ -259,7 +259,7 @@
             },
             "verified_in_queue": true,
             "provider_detailed_status": "You have reached your Metricool account limit.",
-            "last_status_checked_at_utc": "2026-11-29 01:01:07 UTC"
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -267,7 +267,7 @@
           "idea_id": 20,
           "title": "Что делать с гостями, которые пока не знают?",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Как вежливо ответить гостю на \"мы пока не знаем\", если ресторан уже хочет окончательное количество людей?\n\nВ какой момент можно перестать уточнять и просто считать, что человек не придёт?",
@@ -285,18 +285,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187260",
             "post_url": null,
             "post_uuid": "-6319635788285653815",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-6319635788285653815",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T12:09:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -304,7 +306,7 @@
           "idea_id": 35,
           "title": "Три вещи на первом экране приглашения",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Если на первом экране свадебного приглашения оставить только три вещи, что выберете?\n\nИмена, дата, место, фото пары, начало церемонии?\n\nОчень интересно, что для вас важнее всего",
@@ -322,18 +324,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187356",
             "post_url": null,
             "post_uuid": "-6102672060344153059",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-6102672060344153059",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T15:05:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -341,7 +345,7 @@
           "idea_id": 54,
           "title": "Питомец на свадьбе",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Кто брал собаку на свою свадьбу — расскажите, как всё прошло?\n\nОна спокойно была рядом или в итоге у кого-то появился отдельный рабочий день \"слежу за собакой\"? 🙂",
@@ -359,18 +363,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187412",
             "post_url": null,
             "post_uuid": "-527663590826622941",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-527663590826622941",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T18:02:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -378,7 +384,7 @@
           "idea_id": 45,
           "title": "Приглашение как экскурсия по истории пары",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Свадебное приглашение можно начать с места, где вы впервые встретились\n\nДобавить вашу песню, пару фоток и историю, которую друзья до сих пор вспоминают\n\nЯ делаю такие сайты-приглашения под пару. Кому актуально — напишите \"+\", покажу варианты",
@@ -396,18 +402,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187503",
             "post_url": null,
             "post_uuid": "8564739963938424420",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=8564739963938424420",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-29T20:57:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         }
       ]
@@ -421,7 +429,7 @@
           "idea_id": 24,
           "title": "Регистрация и праздник в разные дни",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Расписаться вдвоём в один день, а отметить со всеми позже — для вас хороший вариант?\n\nИли хочется, чтобы \"мы поженились\" и \"мы празднуем\" были одной датой?",
@@ -439,18 +447,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440187904",
             "post_url": null,
             "post_uuid": "-3563018276576474771",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-3563018276576474771",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T09:08:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
           }
         },
         {
@@ -838,17 +848,17 @@
   },
   "execution_journal": ".agents/handoffs/threads-scheduling-2026-11-25-12-01.json",
   "last_live_check": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-11-29 01:01:07 UTC",
+    "observed_at_utc": "2026-11-30 01:01:08 UTC",
     "published_confirmed_today": 0,
     "pending_confirmed_today": 4,
     "error_confirmed_today": 1,
-    "published_confirmed_in_checked_range": 4,
-    "error_confirmed_in_checked_range": 2,
+    "published_confirmed_in_checked_range": 0,
+    "error_confirmed_in_checked_range": 6,
     "checked_dates": [
-      "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ],
     "blocking_service_error": "You have reached your Metricool account limit.",
     "metricool_queue_unchanged": true,
