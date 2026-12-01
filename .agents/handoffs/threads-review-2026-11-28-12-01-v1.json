@@ -1,7 +1,7 @@
 {
   "package_id": "threads-review-2026-11-28-12-01-v1",
-  "version": 8,
-  "status": "PUBLICATION_BLOCKED_BY_ACCOUNT_LIMIT",
+  "version": 9,
+  "status": "PUBLICATION_IN_PROGRESS_WITH_PAST_ERRORS",
   "account": "nickkem_vl",
   "brand_id": "8224996",
   "timezone": "Asia/Vladivostok",
@@ -460,7 +460,7 @@
             },
             "verified_in_queue": true,
             "provider_detailed_status": "You have reached your Metricool account limit.",
-            "last_status_checked_at_utc": "2026-11-30 01:01:08 UTC"
+            "last_status_checked_at_utc": "2026-12-01 01:00:06 UTC"
           }
         },
         {
@@ -468,7 +468,7 @@
           "idea_id": 27,
           "title": "Первый танец без постановки",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Первый танец обязательно ставить с хореографом?\n\nИли можно просто выбрать свою песню, обняться и потанцевать, даже если со стороны это будет выглядеть не как номер из шоу?",
@@ -486,18 +486,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440188007",
             "post_url": null,
             "post_uuid": "7996380432261005533",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=7996380432261005533",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T12:04:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-12-01 01:00:06 UTC"
           }
         },
         {
@@ -505,7 +507,7 @@
           "idea_id": 38,
           "title": "Сколько информации в приглашении уже слишком много?",
           "version": 2,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "В приглашении может быть сколько угодно красивых фоток\n\nНо если гостю проще написать \"а куда ехать?\", чем найти адрес, кажется, мы немного перестарались 🙂",
@@ -523,18 +525,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440188078",
             "post_url": null,
             "post_uuid": "-8192434162685492773",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-8192434162685492773",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T15:07:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-12-01 01:00:06 UTC"
           },
           "revision_history": [
             {
@@ -549,7 +553,7 @@
           "idea_id": 52,
           "title": "Гости выкладывают фотографии раньше пары",
           "version": 3,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Молодожёны просят пока не выкладывать фото со свадьбы\n\nДля вас это нормальная просьба или уже лишний контроль над чужими сторис?",
@@ -567,18 +571,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440188145",
             "post_url": null,
             "post_uuid": "3711184873405697895",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=3711184873405697895",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T18:06:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-12-01 01:00:06 UTC"
           },
           "revision_history": [
             {
@@ -598,7 +604,7 @@
           "idea_id": 50,
           "title": "Концепция приглашения по трём словам из комментариев",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "ERROR",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Опишите свою будущую свадьбу тремя словами\n\nБез \"красивая, весёлая, незабываемая\" 🙂\n\nХочу выбрать один ответ и придумать под него оформление сайта-приглашения",
@@ -616,18 +622,20 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
+            "scheduled": false,
             "published": false,
             "metricool_post_id": "440188202",
             "post_url": null,
             "post_uuid": "-6400208427887410393",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-6400208427887410393",
-            "provider_status": "PENDING",
+            "provider_status": "ERROR",
             "confirmed_publication_date": {
               "dateTime": "2026-11-30T20:59:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "provider_detailed_status": "You have reached your Metricool account limit.",
+            "last_status_checked_at_utc": "2026-12-01 01:00:06 UTC"
           }
         }
       ]
@@ -641,7 +649,7 @@
           "idea_id": 51,
           "title": "Дождь в день свадьбы",
           "version": 1,
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "proposal": {
             "account": "nickkem_vl",
             "text": "Невесты 2027, церемония на улице — это уже решено или вы ещё думаете, что делать, если пойдёт дождь?\n\nКто уже выбирал запасной вариант — что придумали?",
@@ -659,18 +667,19 @@
             "timing_selection_delegated_by_user": true
           },
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440188577",
-            "post_url": null,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgYi1XEiuan",
             "post_uuid": "-5403484188124036755",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-5403484188124036755",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-12-01T09:05:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "network_post_id": "18137490013664817"
           }
         },
         {
@@ -848,19 +857,20 @@
   },
   "execution_journal": ".agents/handoffs/threads-scheduling-2026-11-25-12-01.json",
   "last_live_check": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-11-30 01:01:08 UTC",
-    "published_confirmed_today": 0,
+    "observed_at_utc": "2026-12-01 01:00:06 UTC",
+    "published_confirmed_today": 1,
     "pending_confirmed_today": 4,
-    "error_confirmed_today": 1,
-    "published_confirmed_in_checked_range": 0,
-    "error_confirmed_in_checked_range": 6,
+    "error_confirmed_today": 0,
+    "published_confirmed_in_checked_range": 1,
+    "error_confirmed_in_checked_range": 5,
     "checked_dates": [
-      "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
-    "blocking_service_error": "You have reached your Metricool account limit.",
+    "publication_resumed_confirmed": true,
+    "historical_service_error": "You have reached your Metricool account limit.",
     "metricool_queue_unchanged": true,
     "failed_posts_not_rescheduled": true
   }
