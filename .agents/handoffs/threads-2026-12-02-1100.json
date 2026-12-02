@@ -1,0 +1,138 @@
+{
+  "package_id": "threads-2026-12-02-1100",
+  "version": 1,
+  "status": "AWAITING_USER_REVIEW",
+  "account": "nickkem_vl",
+  "timezone": "Asia/Vladivostok",
+  "date": "2026-12-02",
+  "preparation_only": true,
+  "weekly_plan_status": "NEW_WEEK_NOT_ALLOCATED_OR_APPROVED",
+  "novelty_check": {
+    "exact_comparison_to_available_handoff_json": true,
+    "comparison_texts": 158,
+    "manual_comparison_to_previous_35_and_reference_adaptations": true,
+    "metricool_records_on_today": 0
+  },
+  "posts": [
+    {
+      "display_number": 1,
+      "idea_id": 41,
+      "genre": "question",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Невесты 2027, у вас есть совместная фотка, где вы оба себе нравитесь?\n\nИли всё пока держится на переговорах: \"Ладно, эту можно, но ту никому не показывай\" 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-02"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 2,
+      "idea_id": 2,
+      "genre": "observation",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "В свадебном \"сделаем сами и сэкономим\" почему-то редко считают вечера после работы\n\nДеньги ещё можно посчитать. А вот сколько раз вы скажете \"я больше не могу клеить эти ленточки\" — уже сложнее 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-02"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 3,
+      "idea_id": 39,
+      "genre": "useful_tip",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Если гости приезжают на свадьбу из другого города, проверьте время заселения в отель\n\nЦеремония в 14:00 и заселение в 14:00 — так себе сочетание для человека с чемоданом и костюмом в чехле",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-02"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 4,
+      "idea_id": 31,
+      "genre": "opinion",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Дресс-код на свадьбу должен помогать выбрать одежду, а не отправлять гостей за новой\n\nЕсли платье чуть темнее вашей палитры, но человеку в нём хорошо — я бы не устраивал проверку на входе 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-02"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 5,
+      "idea_id": 45,
+      "genre": "service_offer",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Если ваши отношения начинались с поездок друг к другу, свадебное приглашение можно сделать как билет\n\nС вашими городами, маршрутом и датой свадьбы\n\nЯ Никита, делаю такие сайты под историю пары. Кому актуально — напишите \"+\" в комментариях",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-02"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    }
+  ]
+}
