@@ -5,7 +5,7 @@
   "timezone": "Asia/Vladivostok",
   "from": "2026-11-25",
   "through": "2026-12-01",
-  "status": "PUBLICATION_IN_PROGRESS_WITH_PAST_ERRORS",
+  "status": "COMPLETED_WITH_PUBLICATION_ERRORS",
   "target_count": 35,
   "scheduled_count": 35,
   "user_timing_authorization": "Вперёд. Согласованные посты, по пять в день, примерно равные промежутки, с 9 утра до 9 вечера по Владивостоку; минуты не ровные, выставляй сам.",
@@ -741,19 +741,21 @@
       "date": "2026-12-01T12:07:00+10:00",
       "text": "Невесты 2027, фамилию после свадьбы меняете?\n\nИли уже столько лет представлялись своей, что новая пока вообще не ощущается вашей?",
       "media": [],
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "execution": {
-        "scheduled": true,
-        "published": false,
+        "scheduled": false,
+        "published": true,
         "metricool_post_id": "440188715",
         "post_uuid": "1645364627171855323",
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=1645364627171855323",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "confirmed_publication_date": {
           "dateTime": "2026-12-01T12:07:00",
           "timezone": "Asia/Vladivostok"
         },
-        "verified_in_queue": true
+        "verified_in_queue": true,
+        "post_url": "https://www.threads.com/@nickkem_vl/post/DgY3pBTCn1Q",
+        "network_post_id": "18120683209821818"
       }
     },
     {
@@ -762,19 +764,21 @@
       "date": "2026-12-01T15:04:00+10:00",
       "text": "Какую песню вы бы точно внесли в свадебный стоп-лист?\n\nТу самую, под которую все родственники скажут \"ну включи, нормальная же песня\" 🙂",
       "media": [],
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "execution": {
-        "scheduled": true,
-        "published": false,
+        "scheduled": false,
+        "published": true,
         "metricool_post_id": "440188823",
         "post_uuid": "5231357759478842815",
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=5231357759478842815",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "confirmed_publication_date": {
           "dateTime": "2026-12-01T15:04:00",
           "timezone": "Asia/Vladivostok"
         },
-        "verified_in_queue": true
+        "verified_in_queue": true,
+        "post_url": "https://www.threads.com/@nickkem_vl/post/DgZL3kVCCA2",
+        "network_post_id": "18156600433535888"
       }
     },
     {
@@ -783,19 +787,21 @@
       "date": "2026-12-01T18:09:00+10:00",
       "text": "Как вы собираете пожелания гостей по еде?\n\nОтдельно спрашиваете про ограничения в анкете или надеетесь, что человек сам напишет, если ему что-то нельзя?\n\nКажется, это лучше выяснить до банкета",
       "media": [],
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "execution": {
-        "scheduled": true,
-        "published": false,
+        "scheduled": false,
+        "published": true,
         "metricool_post_id": "440188913",
         "post_uuid": "-381328203330728461",
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-381328203330728461",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "confirmed_publication_date": {
           "dateTime": "2026-12-01T18:09:00",
           "timezone": "Asia/Vladivostok"
         },
-        "verified_in_queue": true
+        "verified_in_queue": true,
+        "post_url": "https://www.threads.com/@nickkem_vl/post/DgZhEb_CPAD",
+        "network_post_id": "18136831816771635"
       }
     },
     {
@@ -804,19 +810,21 @@
       "date": "2026-12-01T20:58:00+10:00",
       "text": "Кто делал свадьбу без ведущего — как в итоге прошёл вечер?\n\nВсе спокойно общались или кто-нибудь всё равно взял организацию в свои руки?",
       "media": [],
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "execution": {
-        "scheduled": true,
-        "published": false,
+        "scheduled": false,
+        "published": true,
         "metricool_post_id": "440188998",
         "post_uuid": "-5858290545156338458",
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-5858290545156338458",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "confirmed_publication_date": {
           "dateTime": "2026-12-01T20:58:00",
           "timezone": "Asia/Vladivostok"
         },
-        "verified_in_queue": true
+        "verified_in_queue": true,
+        "post_url": "https://www.threads.com/@nickkem_vl/post/DgZ0aNMiNEI",
+        "network_post_id": "18091506152287481"
       }
     }
   ],
@@ -874,20 +882,16 @@
   },
   "queue_count": 35,
   "last_live_check": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-12-01 01:00:06 UTC",
-    "published_confirmed_today": 1,
-    "pending_confirmed_today": 4,
-    "error_confirmed_today": 0,
-    "published_confirmed_in_checked_range": 1,
-    "error_confirmed_in_checked_range": 5,
+    "observed_at_utc": "2026-12-02 00:56:01 UTC",
     "checked_dates": [
-      "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
-    "publication_resumed_confirmed": true,
-    "historical_service_error": "You have reached your Metricool account limit.",
+    "published_confirmed_previous_day": 5,
+    "pending_confirmed_today": 0,
+    "records_confirmed_today": 0,
     "metricool_queue_unchanged": true,
     "failed_posts_not_rescheduled": true
   }
