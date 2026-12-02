@@ -1,7 +1,7 @@
 {
   "plan_id": "threads-week-2026-11-25",
-  "version": 11,
-  "status": "PUBLICATION_IN_PROGRESS_WITH_PAST_ERRORS",
+  "version": 12,
+  "status": "COMPLETED_WITH_PUBLICATION_ERRORS",
   "timezone": "Asia/Vladivostok",
   "account": "nickkem_vl",
   "brand_id": "8224996",
@@ -1066,28 +1066,30 @@
           "title": "Фамилия после свадьбы",
           "angle": "Лёгкое обсуждение личного выбора, без оценки правильности решения и юридических советов",
           "hook": "Невесты 2027, фамилию меняете или уже привыкли к своей и не хотите заново со всеми знакомиться?",
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-12-01T12:07:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 32,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440188715",
             "post_uuid": "1645364627171855323",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=1645364627171855323",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-12-01T12:07:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgY3pBTCn1Q",
+            "network_post_id": "18120683209821818"
           }
         },
         {
@@ -1096,28 +1098,30 @@
           "title": "Свадебный плейлист",
           "angle": "Собрать конкретные ответы; обсудить пожелания пары по музыке вне темы постановки первого танца",
           "hook": "Какую песню вы бы запретили включать на своей свадьбе, даже если её попросит самый любимый родственник?",
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-12-01T15:04:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 33,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440188823",
             "post_uuid": "5231357759478842815",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=5231357759478842815",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-12-01T15:04:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgZL3kVCCA2",
+            "network_post_id": "18156600433535888"
           }
         },
         {
@@ -1126,28 +1130,30 @@
           "title": "Еда и ограничения гостей",
           "angle": "Полезная ветка о добровольном уточнении пищевых ограничений при подтверждении участия, без медицинских рекомендаций",
           "hook": "В какой момент подготовки к свадьбе выясняется, что один не ест мясо, второй рыбу, а третьему нельзя орехи?",
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-12-01T18:09:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 34,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440188913",
             "post_uuid": "-381328203330728461",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-381328203330728461",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-12-01T18:09:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgZhEb_CPAD",
+            "network_post_id": "18136831816771635"
           }
         },
         {
@@ -1156,33 +1162,35 @@
           "title": "Свадьба без ведущего",
           "angle": "Обсудить свободный формат праздника и то, кто берёт на себя организацию вечера",
           "hook": "Свадьба без ведущего — реально весело или в итоге ведущим становится самый громкий родственник? 🙂",
-          "status": "SCHEDULED",
+          "status": "PUBLISHED",
           "text_approved": true,
           "media_approved": false,
           "publication_time": "2026-12-01T20:58:00+10:00",
           "publication_time_approved": true,
-          "scheduled": true,
-          "published": false,
+          "scheduled": false,
+          "published": true,
           "review_display_number": 35,
           "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
           "proposal_version": 1,
           "execution": {
-            "scheduled": true,
-            "published": false,
+            "scheduled": false,
+            "published": true,
             "metricool_post_id": "440188998",
             "post_uuid": "-5858290545156338458",
             "planner_url": "https://app.metricool.com/planner/calendar?blogId=8224996&openWithPostUuid=-5858290545156338458",
-            "provider_status": "PENDING",
+            "provider_status": "PUBLISHED",
             "confirmed_publication_date": {
               "dateTime": "2026-12-01T20:58:00",
               "timezone": "Asia/Vladivostok"
             },
-            "verified_in_queue": true
+            "verified_in_queue": true,
+            "post_url": "https://www.threads.com/@nickkem_vl/post/DgZ0aNMiNEI",
+            "network_post_id": "18091506152287481"
           }
         }
       ],
       "review_package": ".agents/handoffs/threads-review-2026-11-28-12-01-v1.json",
-      "status": "PARTIALLY_PUBLISHED"
+      "status": "PUBLISHED"
     }
   ],
   "rules": [
@@ -1215,20 +1223,16 @@
   "content_scheduled_through": "2026-12-01",
   "last_scheduled_at": "2026-12-01T20:58:00+10:00",
   "last_live_check": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "timezone": "Asia/Vladivostok",
-    "observed_at_utc": "2026-12-01 01:00:06 UTC",
-    "published_confirmed_today": 1,
-    "pending_confirmed_today": 4,
-    "error_confirmed_today": 0,
-    "published_confirmed_in_checked_range": 1,
-    "error_confirmed_in_checked_range": 5,
+    "observed_at_utc": "2026-12-02 00:56:01 UTC",
     "checked_dates": [
-      "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
-    "publication_resumed_confirmed": true,
-    "historical_service_error": "You have reached your Metricool account limit.",
+    "published_confirmed_previous_day": 5,
+    "pending_confirmed_today": 0,
+    "records_confirmed_today": 0,
     "metricool_queue_unchanged": true,
     "failed_posts_not_rescheduled": true
   }
