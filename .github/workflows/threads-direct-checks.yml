@@ -1,0 +1,23 @@
+name: Direct Threads offline checks
+on:
+  pull_request:
+    paths:
+      - 'automations/threads_direct/**'
+      - '.github/workflows/threads-direct-checks.yml'
+  push:
+    paths:
+      - 'automations/threads_direct/**'
+      - '.github/workflows/threads-direct-checks.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s automations/threads_direct -p 'test_*.py' -v
+      - run: python -m py_compile automations/threads_direct/publisher.py
+# This workflow has no publication command, publishing permission, or token.

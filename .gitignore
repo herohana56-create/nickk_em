@@ -1,0 +1,9 @@
+# Local credentials and direct Threads runtime state
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/credentials.json.*
+.threads-state/
+__pycache__/
+*.py[cod]
