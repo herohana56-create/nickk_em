@@ -1,0 +1,185 @@
+{
+  "package_id": "threads-2026-12-04-1100",
+  "version": 1,
+  "status": "AWAITING_USER_REVIEW",
+  "account": "nickkem_vl",
+  "timezone": "Asia/Vladivostok",
+  "date": "2026-12-04",
+  "preparation_only": true,
+  "weekly_plan_status": "NEW_WEEK_NOT_ALLOCATED_OR_APPROVED",
+  "prior_unconfirmed_package": ".agents/handoffs/threads-2026-12-02-1100.json",
+  "prior_drafts_not_carried_forward": true,
+  "novelty_check": {
+    "exact_comparison_to_available_handoff_json": true,
+    "comparison_texts": 132,
+    "manual_comparison_to_previous_35_and_december_2": true,
+    "metricool_read_available": true,
+    "metricool_records_on_today": 0,
+    "checked_range": [
+      "2026-12-02",
+      "2026-12-10"
+    ],
+    "existing_metricool_records_untouched": true,
+    "observed_metricool_records": [
+      {
+        "id": "450795305",
+        "publish_at": {
+          "dateTime": "2026-12-03T20:57:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PUBLISHED",
+        "legacy_campaign_original_id": "440187503"
+      },
+      {
+        "id": "450795542",
+        "publish_at": {
+          "dateTime": "2026-12-08T15:07:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING",
+        "legacy_campaign_original_id": "440188078"
+      },
+      {
+        "id": "450795670",
+        "publish_at": {
+          "dateTime": "2026-12-10T12:09:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING",
+        "legacy_campaign_original_id": "440187260"
+      },
+      {
+        "id": "450795758",
+        "publish_at": {
+          "dateTime": "2026-12-05T12:00:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING",
+        "legacy_campaign_original_id": "440187191"
+      }
+    ],
+    "rescheduling_authorization_not_inferred_from_queue": true
+  },
+  "posts": [
+    {
+      "display_number": 1,
+      "idea_id": 1,
+      "genre": "question",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Женихи 2027, на какую свадебную трату вы сначала сказали \"да зачем это вообще\", а потом сами настояли, чтобы она была? 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-04"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 2,
+      "idea_id": 53,
+      "genre": "observation",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Можно поменять фамилию после свадьбы и всё равно автоматически представляться старой\n\nНовая жизнь началась, а автозаполнение в голове ещё не обновилось 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-04"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 3,
+      "idea_id": 56,
+      "genre": "useful_tip",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "В анкете гостя к \"мясо или рыба?\" стоит добавить необязательное поле \"Что вам нельзя есть?\"\n\nПотому что выбрать рыбу и предупредить об аллергии на орехи — разные вещи",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-04"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 4,
+      "idea_id": 27,
+      "genre": "opinion",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Я за первый танец длиной в один любимый припев\n\nПотанцевали вдвоём, позвали друзей — и дальше все вместе\n\nКому тоже спокойнее без трёх минут под взглядами всего зала?",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-04"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 5,
+      "idea_id": 43,
+      "genre": "service_offer",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Если ваши свидания — это настолки до ночи, приглашение на свадьбу можно оформить как начало новой игры\n\nВы — главные герои, гости собираются в команду, а программа дня выглядит как карта\n\nЯ Никита, делаю сайты-приглашения под вашу историю. Кому актуально — напишите \"+\" в комментариях",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-04"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    }
+  ]
+}
