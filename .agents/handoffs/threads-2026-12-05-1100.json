@@ -1,0 +1,175 @@
+{
+  "package_id": "threads-2026-12-05-1100",
+  "version": 1,
+  "status": "AWAITING_USER_REVIEW",
+  "account": "nickkem_vl",
+  "timezone": "Asia/Vladivostok",
+  "date": "2026-12-05",
+  "preparation_only": true,
+  "weekly_plan_status": "NEW_WEEK_NOT_ALLOCATED_OR_APPROVED",
+  "prior_unconfirmed_packages": [
+    ".agents/handoffs/threads-2026-12-02-1100.json",
+    ".agents/handoffs/threads-2026-12-04-1100.json"
+  ],
+  "prior_drafts_not_carried_forward": true,
+  "novelty_check": {
+    "exact_comparison_to_available_handoff_json": true,
+    "comparison_texts": 136,
+    "manual_comparison_to_previous_35_and_december_2_and_4": true,
+    "metricool_read_available": true,
+    "checked_range": [
+      "2026-12-04",
+      "2026-12-11"
+    ],
+    "existing_metricool_records_untouched": true,
+    "observed_metricool_records": [
+      {
+        "id": "450795542",
+        "publish_at": {
+          "dateTime": "2026-12-08T15:07:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": "450795670",
+        "publish_at": {
+          "dateTime": "2026-12-10T12:09:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": "450795758",
+        "publish_at": {
+          "dateTime": "2026-12-05T12:00:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      }
+    ],
+    "rescheduling_authorization_not_inferred_from_queue": true
+  },
+  "posts": [
+    {
+      "display_number": 1,
+      "idea_id": 55,
+      "genre": "question",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Невесты 2027, какую песню вы хотите услышать на свадьбе именно ради реакции друзей?\n\nЧтобы с первых секунд началось: \"Да ладно, вы серьёзно её включили?!\" 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-05"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 2,
+      "idea_id": 51,
+      "genre": "observation",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Прогноз погоды за месяц до свадьбы — это когда дождь уже отменили, потом вернули, потом снова отменили\n\nА ты всё равно проверяешь ещё раз 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-05"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 3,
+      "idea_id": 54,
+      "genre": "useful_tip",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Если берёте собаку на свадьбу, заранее уточните у площадки, где ей можно быть\n\n\"С животными можно\" и \"можно весь вечер бегать по банкетному залу\" могут оказаться разными договорённостями",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-05"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 4,
+      "idea_id": 59,
+      "genre": "opinion",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Свидетелям на свадьбе тоже хочется поесть, потанцевать и побыть с друзьями\n\nЯ бы заранее обсудил с ними конкретные просьбы. Иначе красивое \"будь рядом в важный день\" легко превращается в рабочую смену",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-05"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 5,
+      "idea_id": 44,
+      "genre": "service_offer",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Приглашение на свадьбу можно оформить как вашу переписку\n\nНачать с первого \"привет\", добавить смешной диалог и закончить приглашением гостей\n\nДелаю такие сайты под историю пары. Кому близка идея — напишите \"+\" в комментариях",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-05"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    }
+  ]
+}
