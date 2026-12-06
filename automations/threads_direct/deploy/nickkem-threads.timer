@@ -1,0 +1,12 @@
+[Unit]
+Description=Check approved Threads queue every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:05
+AccuracySec=1s
+RandomizedDelaySec=0
+Persistent=false
+Unit=nickkem-threads.service
+
+[Install]
+WantedBy=timers.target

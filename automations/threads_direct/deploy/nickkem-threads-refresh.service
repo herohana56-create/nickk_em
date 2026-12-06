@@ -1,0 +1,13 @@
+[Unit]
+Description=Check identity and refresh Threads token when less than 30 days remain
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=%h/.local/state/nickkem-threads/credentials.json
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/usr/bin/python3 %h/nickk_em/automations/threads_direct/publisher.py refresh
+TimeoutStartSec=120
+NoNewPrivileges=true
+PrivateTmp=true

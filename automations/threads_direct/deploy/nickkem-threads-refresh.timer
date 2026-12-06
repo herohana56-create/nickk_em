@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Threads token check
+
+[Timer]
+OnCalendar=*-*-* 03:17:00 Asia/Vladivostok
+Persistent=true
+Unit=nickkem-threads-refresh.service
+
+[Install]
+WantedBy=timers.target
