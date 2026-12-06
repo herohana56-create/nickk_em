@@ -1,0 +1,184 @@
+{
+  "package_id": "threads-2026-12-06-1100",
+  "version": 1,
+  "status": "AWAITING_USER_REVIEW",
+  "account": "nickkem_vl",
+  "timezone": "Asia/Vladivostok",
+  "date": "2026-12-06",
+  "preparation_only": true,
+  "weekly_plan_status": "NEW_WEEK_NOT_ALLOCATED_OR_APPROVED",
+  "prior_unconfirmed_packages": [
+    ".agents/handoffs/threads-2026-12-02-1100.json",
+    ".agents/handoffs/threads-2026-12-04-1100.json",
+    ".agents/handoffs/threads-2026-12-05-1100.json"
+  ],
+  "prior_drafts_not_carried_forward": true,
+  "novelty_check": {
+    "exact_comparison_to_available_handoff_json": true,
+    "comparison_texts": 142,
+    "manual_comparison_to_previous_35_and_december_2_4_5": true,
+    "metricool_read_available": true,
+    "checked_range": [
+      "2026-12-05",
+      "2026-12-12"
+    ],
+    "existing_metricool_records_untouched": true,
+    "observed_metricool_records": [
+      {
+        "id": "450795542",
+        "publish_at": {
+          "dateTime": "2026-12-08T15:07:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": "450795670",
+        "publish_at": {
+          "dateTime": "2026-12-10T12:09:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      },
+      {
+        "id": "450795758",
+        "publish_at": {
+          "dateTime": "2026-12-05T12:00:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PUBLISHED"
+      },
+      {
+        "id": "450795857",
+        "publish_at": {
+          "dateTime": "2026-12-12T15:05:00",
+          "timezone": "Asia/Vladivostok"
+        },
+        "status": "PENDING"
+      }
+    ],
+    "rescheduling_authorization_not_inferred_from_queue": true
+  },
+  "posts": [
+    {
+      "display_number": 1,
+      "idea_id": 24,
+      "genre": "question",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Если расписались в один день, а свадьбу сыграли в другой — какую дату теперь празднуете как годовщину?\n\nИли это удобный повод отмечать дважды? 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-06"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 2,
+      "idea_id": 16,
+      "genre": "observation",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Когда гость отменяет участие за день до свадьбы, удалить его из списка легко\n\nА вот забыть про оплаченный ужин и вечера, потраченные на рассадку, уже сложнее 🙂",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-06"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 3,
+      "idea_id": 40,
+      "genre": "useful_tip",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Невесты 2027, если в приглашении есть трансфер, укажите отдельно время его отправления\n\n\"Банкет до 23:00\" ещё не объясняет гостю, в 23:00 он только прощается или уже должен сидеть в автобусе",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-06"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 4,
+      "idea_id": 60,
+      "genre": "opinion",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "Приносить своё на безалкогольную свадьбу \"чтобы никому не мешать\" — по-моему, всё равно спорная идея\n\nПара ведь уже выбрала формат праздника\n\nИли вы считаете, что содержимое бокала — личное дело каждого гостя?",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-06"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    },
+    {
+      "display_number": 5,
+      "idea_id": 50,
+      "genre": "service_offer",
+      "version": 1,
+      "status": "DRAFT",
+      "proposal": {
+        "account": "nickkem_vl",
+        "text": "\"Лес, костёр, свои\" и \"город, неон, танцы\" — уже две совсем разные идеи для свадебного приглашения\n\nЕсли сложно объяснить, какое оформление вам хочется, начните с трёх слов про вашу свадьбу\n\nДелаю сайты под вашу пару. Кому актуально — напишите \"+\" в комментариях",
+        "media": [],
+        "publish_at": null,
+        "proposed_day": "2026-12-06"
+      },
+      "approval": {
+        "approved_by_user": false,
+        "text_approved": false,
+        "media_approved": false,
+        "publication_time_approved": false
+      },
+      "execution": {
+        "scheduled": false,
+        "published": false
+      }
+    }
+  ]
+}
