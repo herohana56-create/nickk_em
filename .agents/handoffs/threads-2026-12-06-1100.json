@@ -1,7 +1,7 @@
 {
   "package_id": "threads-2026-12-06-1100",
-  "version": 1,
-  "status": "AWAITING_USER_REVIEW",
+  "version": 2,
+  "status": "TEXT_APPROVED_AWAITING_SCHEDULE_AND_CAPACITY_DECISION",
   "account": "nickkem_vl",
   "timezone": "Asia/Vladivostok",
   "date": "2026-12-06",
@@ -65,7 +65,7 @@
       "idea_id": 24,
       "genre": "question",
       "version": 1,
-      "status": "DRAFT",
+      "status": "TEXT_APPROVED_AWAITING_SCHEDULE",
       "proposal": {
         "account": "nickkem_vl",
         "text": "Если расписались в один день, а свадьбу сыграли в другой — какую дату теперь празднуете как годовщину?\n\nИли это удобный повод отмечать дважды? 🙂",
@@ -74,10 +74,15 @@
         "proposed_day": "2026-12-06"
       },
       "approval": {
-        "approved_by_user": false,
-        "text_approved": false,
-        "media_approved": false,
-        "publication_time_approved": false
+        "approved_by_user": true,
+        "text_approved": true,
+        "media_approved": true,
+        "publication_time_approved": false,
+        "profile_approved": true,
+        "approved_text": "Если расписались в один день, а свадьбу сыграли в другой — какую дату теперь празднуете как годовщину?\n\nИли это удобный повод отмечать дважды? 🙂",
+        "approved_text_version": 1,
+        "evidence": "Все ок, давай публиковать",
+        "scope": "Latest five-post package shown on December 6; does not approve earlier packages"
       },
       "execution": {
         "scheduled": false,
@@ -89,7 +94,7 @@
       "idea_id": 16,
       "genre": "observation",
       "version": 1,
-      "status": "DRAFT",
+      "status": "TEXT_APPROVED_AWAITING_SCHEDULE",
       "proposal": {
         "account": "nickkem_vl",
         "text": "Когда гость отменяет участие за день до свадьбы, удалить его из списка легко\n\nА вот забыть про оплаченный ужин и вечера, потраченные на рассадку, уже сложнее 🙂",
@@ -98,10 +103,15 @@
         "proposed_day": "2026-12-06"
       },
       "approval": {
-        "approved_by_user": false,
-        "text_approved": false,
-        "media_approved": false,
-        "publication_time_approved": false
+        "approved_by_user": true,
+        "text_approved": true,
+        "media_approved": true,
+        "publication_time_approved": false,
+        "profile_approved": true,
+        "approved_text": "Когда гость отменяет участие за день до свадьбы, удалить его из списка легко\n\nА вот забыть про оплаченный ужин и вечера, потраченные на рассадку, уже сложнее 🙂",
+        "approved_text_version": 1,
+        "evidence": "Все ок, давай публиковать",
+        "scope": "Latest five-post package shown on December 6; does not approve earlier packages"
       },
       "execution": {
         "scheduled": false,
@@ -113,7 +123,7 @@
       "idea_id": 40,
       "genre": "useful_tip",
       "version": 1,
-      "status": "DRAFT",
+      "status": "TEXT_APPROVED_AWAITING_SCHEDULE",
       "proposal": {
         "account": "nickkem_vl",
         "text": "Невесты 2027, если в приглашении есть трансфер, укажите отдельно время его отправления\n\n\"Банкет до 23:00\" ещё не объясняет гостю, в 23:00 он только прощается или уже должен сидеть в автобусе",
@@ -122,10 +132,15 @@
         "proposed_day": "2026-12-06"
       },
       "approval": {
-        "approved_by_user": false,
-        "text_approved": false,
-        "media_approved": false,
-        "publication_time_approved": false
+        "approved_by_user": true,
+        "text_approved": true,
+        "media_approved": true,
+        "publication_time_approved": false,
+        "profile_approved": true,
+        "approved_text": "Невесты 2027, если в приглашении есть трансфер, укажите отдельно время его отправления\n\n\"Банкет до 23:00\" ещё не объясняет гостю, в 23:00 он только прощается или уже должен сидеть в автобусе",
+        "approved_text_version": 1,
+        "evidence": "Все ок, давай публиковать",
+        "scope": "Latest five-post package shown on December 6; does not approve earlier packages"
       },
       "execution": {
         "scheduled": false,
@@ -137,7 +152,7 @@
       "idea_id": 60,
       "genre": "opinion",
       "version": 1,
-      "status": "DRAFT",
+      "status": "TEXT_APPROVED_AWAITING_SCHEDULE",
       "proposal": {
         "account": "nickkem_vl",
         "text": "Приносить своё на безалкогольную свадьбу \"чтобы никому не мешать\" — по-моему, всё равно спорная идея\n\nПара ведь уже выбрала формат праздника\n\nИли вы считаете, что содержимое бокала — личное дело каждого гостя?",
@@ -146,10 +161,15 @@
         "proposed_day": "2026-12-06"
       },
       "approval": {
-        "approved_by_user": false,
-        "text_approved": false,
-        "media_approved": false,
-        "publication_time_approved": false
+        "approved_by_user": true,
+        "text_approved": true,
+        "media_approved": true,
+        "publication_time_approved": false,
+        "profile_approved": true,
+        "approved_text": "Приносить своё на безалкогольную свадьбу \"чтобы никому не мешать\" — по-моему, всё равно спорная идея\n\nПара ведь уже выбрала формат праздника\n\nИли вы считаете, что содержимое бокала — личное дело каждого гостя?",
+        "approved_text_version": 1,
+        "evidence": "Все ок, давай публиковать",
+        "scope": "Latest five-post package shown on December 6; does not approve earlier packages"
       },
       "execution": {
         "scheduled": false,
@@ -161,7 +181,7 @@
       "idea_id": 50,
       "genre": "service_offer",
       "version": 1,
-      "status": "DRAFT",
+      "status": "TEXT_APPROVED_AWAITING_SCHEDULE",
       "proposal": {
         "account": "nickkem_vl",
         "text": "\"Лес, костёр, свои\" и \"город, неон, танцы\" — уже две совсем разные идеи для свадебного приглашения\n\nЕсли сложно объяснить, какое оформление вам хочется, начните с трёх слов про вашу свадьбу\n\nДелаю сайты под вашу пару. Кому актуально — напишите \"+\" в комментариях",
@@ -170,15 +190,83 @@
         "proposed_day": "2026-12-06"
       },
       "approval": {
-        "approved_by_user": false,
-        "text_approved": false,
-        "media_approved": false,
-        "publication_time_approved": false
+        "approved_by_user": true,
+        "text_approved": true,
+        "media_approved": true,
+        "publication_time_approved": false,
+        "profile_approved": true,
+        "approved_text": "\"Лес, костёр, свои\" и \"город, неон, танцы\" — уже две совсем разные идеи для свадебного приглашения\n\nЕсли сложно объяснить, какое оформление вам хочется, начните с трёх слов про вашу свадьбу\n\nДелаю сайты под вашу пару. Кому актуально — напишите \"+\" в комментариях",
+        "approved_text_version": 1,
+        "evidence": "Все ок, давай публиковать",
+        "scope": "Latest five-post package shown on December 6; does not approve earlier packages"
       },
       "execution": {
         "scheduled": false,
         "published": false
       }
     }
-  ]
+  ],
+  "latest_user_feedback": {
+    "message": "Все ок, давай публиковать",
+    "interpreted_scope": "Latest December 6 package, posts 1–5",
+    "other_draft_packages_approved": false
+  },
+  "proposed_schedule": {
+    "date": "2026-12-07",
+    "timezone": "Asia/Vladivostok",
+    "account": "nickkem_vl",
+    "media": [],
+    "status": "PROPOSED_NOT_SCHEDULED",
+    "posts": [
+      {
+        "display_number": 1,
+        "idea_id": 24,
+        "publish_at": "2026-12-07T09:02:00+10:00"
+      },
+      {
+        "display_number": 2,
+        "idea_id": 16,
+        "publish_at": "2026-12-07T12:06:00+10:00"
+      },
+      {
+        "display_number": 3,
+        "idea_id": 40,
+        "publish_at": "2026-12-07T15:03:00+10:00"
+      },
+      {
+        "display_number": 4,
+        "idea_id": 60,
+        "publish_at": "2026-12-07T18:08:00+10:00"
+      },
+      {
+        "display_number": 5,
+        "idea_id": 50,
+        "publish_at": "2026-12-07T20:57:00+10:00"
+      }
+    ]
+  },
+  "capacity_check": {
+    "read_at_utc": "2026-12-06 16:59:37 UTC",
+    "range": [
+      "2026-12-01",
+      "2026-12-31"
+    ],
+    "published_records": 7,
+    "pending_records": 9,
+    "monthly_free_limit": 20,
+    "personal_plan_verified": false,
+    "remaining_if_free_after_existing_queue": 4,
+    "requested_new_posts": 5,
+    "shortfall_if_free": 1,
+    "metricool_queue_unchanged": true,
+    "requires_decision": "Remove or defer an existing December post, defer one new post, or confirm paid plan capacity"
+  },
+  "capacity_resolution_proposal": {
+    "existing_record_id": "450796297",
+    "existing_record_date": "2026-12-22T20:59:00+10:00",
+    "existing_record_text": "Опишите свою будущую свадьбу тремя словами\n\nБез \"красивая, весёлая, незабываемая\" 🙂\n\nХочу выбрать один ответ и придумать под него оформление сайта-приглашения",
+    "action": "Save existing record as draft instead of automatic publication; only with user approval",
+    "approved": false,
+    "reason": "Both old and new post 5 use three-word wedding concept; five new posts plus remaining December queue would total 20 on Free"
+  }
 }
